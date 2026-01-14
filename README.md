@@ -37,6 +37,21 @@ Terraform Landscape is also available via [Homebrew](https://brew.sh/).
 brew install terraform_landscape
 ```
 
+# Environment Setup Guide
+
+To configure the application for local and production environments, follow the instructions below for setting up your `.env` files.
+
+## Local Development Setup
+
+Create a `.env.local` file in the root directory and configure it with the necessary environment variables:
+
+```env
+NODE_ENV=development
+PORT=3000
+DATABASE_URL=postgres://localhost:5432/mydb
+API_KEY=your_local_api_key
+```
+
 ## Usage
 
 Pipe the output of `terraform plan` into `landscape` to reformat the output.
